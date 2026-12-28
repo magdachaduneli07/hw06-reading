@@ -5,6 +5,6 @@ average pages: 14
 Total days to reach 200 pages: 14
 
 დღე 	გვერდები	ჯამი
-1	11	11
-2	12	23
-3	13	36
+1	      11	     11
+2	      12	     23
+3	      13       36
