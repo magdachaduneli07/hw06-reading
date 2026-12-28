@@ -4,7 +4,7 @@ days with more than 13 pages: 3
 average pages: 14
 Total days to reach 200 pages: 14
 
-| Day | Pages | Sum |
+| დღე | გვერდები | ჯამი |
 | --- | --- | --- |
 | 1 | 11 | 11 |
 | 2 | 12 | 23 |
